@@ -394,7 +394,7 @@
             ]
           },
           {
-            "group": "Project handoffs",
+            "group": "Import from another assistant",
             "pages": [
               "aiden/project-handoff",
               "aiden/project-handoff/chatgpt",

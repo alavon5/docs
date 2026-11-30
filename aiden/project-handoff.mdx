@@ -1,9 +1,9 @@
 ---
-title: "Bring a project handoff into AiDen"
-description: "Continue work from another AI assistant by attaching a reviewed Markdown summary to an AiDen chat."
+title: "Import project context into AiDen"
+description: "Bring your goals, decisions, and next steps from another AI assistant into a private AiDen chat."
 ---
 
-A project handoff gives AiDen the goals, decisions, and next steps from work you started somewhere else. It is a Markdown document you review and attach to a private chat.
+A project handoff gives AiDen the goals, decisions, and next steps from work you started somewhere else. It is a Markdown document you review and share in a private chat. Use the guide for your source assistant below to prepare one.
 
 ## Create the project handoff
 
@@ -34,11 +34,15 @@ Open the file in a plain-text editor and correct anything the source assistant m
 
 1. Open [AiDen](https://aiden.intel.bosscart.io) and choose the destination **Workspace**.
 2. Start or open a **private chat**.
-3. Select **Files → Attach project handoff** and choose your `.md` file.
-4. Wait for the attachment to finish processing. Tell AiDen what to pick up. For example, “Read this handoff, summarize the decisions still in force, then draft the email listed under Next action.”
-5. To organize the conversation, create a folder under **Projects** in the sidebar. Open the chat menu, choose **Move to project**, and select the folder.
+3. If you see **Files → Attach project handoff**, select it and choose your `.md` file.
+4. After sharing the handoff, tell AiDen what to pick up. For example, “Read this handoff, summarize the decisions still in force, then draft the email listed under Next action.”
+5. If **Projects** is available in your sidebar, you can create a folder and use **Move to project** in the chat menu to organize the conversation.
 
-The handoff is context for the chat where you attach it. A project folder organizes chats. For a new chat that needs the same handoff, attach it again using **Files** in the same workspace. Use **Upload file** separately for any supporting documents you want AiDen to read.
+<Note>
+  If **Attach project handoff** is absent, paste your reviewed summary into a private chat. For a long handoff, start with the goal, current status, and next action, then share the remaining context as needed.
+</Note>
+
+The handoff gives context to the chat where you share it. If a new chat needs the same handoff, share it again there.
 
 ## Choose your source
 
@@ -57,6 +61,5 @@ The handoff is context for the chat where you attach it. A project folder organi
 
 ## Troubleshoot
 
-- **No handoff option.** Check that you are in a private chat and that the Files control is available. If you have **Files → Upload file** and Markdown upload is offered, use that option.
-- **The file is rejected.** Use a nonempty UTF-8 file ending in `.md`. AiDen accepts files up to 15 MB and uses up to 40,000 characters of extracted text per file. Put current decisions and next steps first, or split longer notes into focused files. You can attach up to three documents in a message.
+- **The attachment is rejected.** Use a nonempty UTF-8 file ending in `.md`. AiDen accepts files up to 15 MB and uses up to 40,000 characters of extracted text per file. Put current decisions and next steps first, or split longer notes into focused files. You can attach up to three documents in a message.
 - **AiDen can't open a referenced file or link.** Attach the authorized source document separately or add a short excerpt to the handoff. A link only points to the original resource.

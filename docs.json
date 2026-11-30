@@ -21,6 +21,13 @@
             ]
           },
           {
+            "group": "AiDen in Bosscart",
+            "root": "builder/aiden",
+            "pages": [
+              "builder/aiden/how-to-use-aiden"
+            ]
+          },
+          {
             "group": "Platform",
             "pages": [
               {
@@ -383,8 +390,7 @@
           {
             "group": "Start here",
             "pages": [
-              "aiden",
-              "aiden/how-to-use-aiden"
+              "aiden"
             ]
           }
         ]
@@ -441,12 +447,8 @@
   },
   "redirects": [
     {
-      "source": "/builder/aiden",
-      "destination": "/aiden"
-    },
-    {
-      "source": "/builder/aiden/how-to-use-aiden",
-      "destination": "/aiden/how-to-use-aiden"
+      "source": "/aiden/how-to-use-aiden",
+      "destination": "/builder/aiden/how-to-use-aiden"
     },
     {
       "source": "/endpoints",

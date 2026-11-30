@@ -1,0 +1,13 @@
+---
+title: "Bring a GitHub Copilot project into AiDen"
+description: "Prepare a handoff from Copilot Chat or an existing cloud-agent pull request."
+---
+
+1. In VS Code, open the relevant Copilot Chat session. Paste the [handoff prompt](/aiden/project-handoff#create-the-project-handoff).
+2. Right-click the final reply and choose **Copy Final Response** if available, then paste it into `project-handoff.md`. VS Code's **Chat: Export Chat** command produces a JSON record you can use locally to recover details.
+3. For a Copilot cloud-agent task, use the existing session and review its pull request. Include the PR link, branch, material changes, CI status, and open review comments. Ask for a Markdown summary or collect those details in the file yourself.
+4. Review file paths, test results, and any private links before attaching the handoff in AiDen.
+
+[VS Code chat export and copy](https://code.visualstudio.com/docs/agents/run/sessions/session-history) · [GitHub Copilot agents](https://docs.github.com/en/enterprise-cloud%40latest/copilot/concepts/agent-capabilities/about-agents/about-github-copilot-agents)
+
+When your Markdown file is ready, follow [Attach it in AiDen](/aiden/project-handoff#attach-it-in-aiden).

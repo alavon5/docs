@@ -392,6 +392,24 @@
             "pages": [
               "aiden"
             ]
+          },
+          {
+            "group": "Import from another assistant",
+            "pages": [
+              "aiden/project-handoff",
+              "aiden/project-handoff/chatgpt",
+              "aiden/project-handoff/claude",
+              "aiden/project-handoff/gemini",
+              "aiden/project-handoff/gemini-notebook",
+              "aiden/project-handoff/gemini-cli",
+              "aiden/project-handoff/perplexity",
+              "aiden/project-handoff/microsoft-copilot",
+              "aiden/project-handoff/grok",
+              "aiden/project-handoff/codex",
+              "aiden/project-handoff/claude-code",
+              "aiden/project-handoff/cursor",
+              "aiden/project-handoff/github-copilot"
+            ]
           }
         ]
       },

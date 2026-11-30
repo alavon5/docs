@@ -1,0 +1,12 @@
+---
+title: "Bring a Gemini CLI project into AiDen"
+description: "Save a project summary or reviewed transcript from Gemini CLI."
+---
+
+1. Resume the relevant session from the project directory. Paste the [handoff prompt](/aiden/project-handoff#create-the-project-handoff) and ask Gemini CLI to write its answer to `project-handoff.md`.
+2. Check the file and verify the branch, affected paths, and last known test results.
+3. If you need a transcript for reference, run `/chat share session-reference.md`. The `/resume share` alias also writes a file. Pull the relevant decisions into the handoff and review what you copied before attaching it.
+
+[Gemini CLI commands](https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/commands.md)
+
+When your Markdown file is ready, follow [Attach it in AiDen](/aiden/project-handoff#attach-it-in-aiden).

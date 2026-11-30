@@ -1,0 +1,13 @@
+---
+title: "Bring a Codex project into AiDen"
+description: "Save an AiDen handoff from a Codex workspace or coding task."
+---
+
+1. Open the Codex task in the app or resume the relevant Codex CLI session in the repository.
+2. Paste the [handoff prompt](/aiden/project-handoff#create-the-project-handoff). Ask Codex to write `project-handoff.md` in its current workspace if that workspace is writable.
+3. Ask for the repository, branch or commit, paths changed, pending edits, and the exact verification commands and outcomes. Review the file against the current diff and any linked pull request.
+4. If you used a hosted task, get the resulting file through your allowed task or repository workflow. Copy the final handoff into a local `.md` file if that is simpler. Never include credentials, environment values, or raw logs containing secrets.
+
+[Codex CLI](https://learn.chatgpt.com/docs/codex/cli) · [Codex development workflows](https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex)
+
+When your Markdown file is ready, follow [Attach it in AiDen](/aiden/project-handoff#attach-it-in-aiden).

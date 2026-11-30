@@ -1,0 +1,13 @@
+---
+title: "Bring a Cursor project into AiDen"
+description: "Create a concise handoff from Cursor Agent with repository context."
+---
+
+1. Open the local or cloud Agent conversation that contains the work.
+2. Paste the [handoff prompt](/aiden/project-handoff#create-the-project-handoff) and ask Cursor to write `project-handoff.md` in the workspace, or to return the handoff as Markdown if you only have chat access.
+3. Check what Cursor actually changed against your diff. Keep the branch, relevant files, pending changes, and the commands that verified the work.
+4. If the response stays in chat, use **Copy Message** where available, or copy the output text, then save it as a local `.md` file. For a cloud task, use the task's available files or review view and include the branch or pull request link.
+
+[Cursor Agent overview](https://cursor.com/docs/agent/overview) · [Cursor IDE release notes](https://prod.cursor.com/docs/release-notes/ide)
+
+When your Markdown file is ready, follow [Attach it in AiDen](/aiden/project-handoff#attach-it-in-aiden).

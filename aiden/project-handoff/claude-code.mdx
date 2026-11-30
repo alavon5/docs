@@ -1,0 +1,13 @@
+---
+title: "Bring a Claude Code project into AiDen"
+description: "Capture repository state and next steps from Claude Code."
+---
+
+1. In Claude Code, resume the relevant session in the same repository. Paste the [handoff prompt](/aiden/project-handoff#create-the-project-handoff) and ask Claude Code to write `project-handoff.md`.
+2. Ask it to list affected paths, the branch or commit, relevant instructions from `CLAUDE.md`, and which tests passed, failed, or remain pending.
+3. If you need the transcript to reconstruct a decision, the terminal command `/export session-reference.txt` writes a plain-text transcript. Review the transcript locally and copy just the decisions and evidence you want in the handoff.
+4. In a hosted session, use your allowed file workflow or copy the final Markdown response into a local file.
+
+[Claude Code commands](https://code.claude.com/docs/en/commands) · [How Claude Code works](https://code.claude.com/docs/en/how-claude-code-works) · [Claude Code in the cloud](https://code.claude.com/docs/en/claude-code-on-the-web)
+
+When your Markdown file is ready, follow [Attach it in AiDen](/aiden/project-handoff#attach-it-in-aiden).

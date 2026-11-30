@@ -21,13 +21,6 @@
             ]
           },
           {
-            "group": "AiDen AI helper",
-            "pages": [
-              "builder/aiden/how-to-use-aiden"
-            ],
-            "root": "builder/aiden"
-          },
-          {
             "group": "Platform",
             "pages": [
               {
@@ -385,7 +378,37 @@
         "directory": "card"
       },
       {
-        "tab": "API Guide",
+        "tab": "AiDen",
+        "groups": [
+          {
+            "group": "Start here",
+            "pages": [
+              "aiden",
+              "aiden/how-to-use-aiden"
+            ]
+          },
+          {
+            "group": "Project handoffs",
+            "pages": [
+              "aiden/project-handoff",
+              "aiden/project-handoff/chatgpt",
+              "aiden/project-handoff/claude",
+              "aiden/project-handoff/gemini",
+              "aiden/project-handoff/gemini-notebook",
+              "aiden/project-handoff/gemini-cli",
+              "aiden/project-handoff/perplexity",
+              "aiden/project-handoff/microsoft-copilot",
+              "aiden/project-handoff/grok",
+              "aiden/project-handoff/codex",
+              "aiden/project-handoff/claude-code",
+              "aiden/project-handoff/cursor",
+              "aiden/project-handoff/github-copilot"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API",
         "groups": [
           {
             "group": "Start here",
@@ -408,15 +431,15 @@
             "pages": [
               "support-resources"
             ]
+          },
+          {
+            "group": "Endpoints",
+            "openapi": {
+              "source": "openapi.json",
+              "directory": "endpoints"
+            }
           }
         ]
-      },
-      {
-        "tab": "Endpoints",
-        "openapi": {
-          "source": "openapi.json",
-          "directory": "endpoints"
-        }
       }
     ],
     "global": {
@@ -435,6 +458,18 @@
     }
   },
   "redirects": [
+    {
+      "source": "/builder/aiden",
+      "destination": "/aiden"
+    },
+    {
+      "source": "/builder/aiden/how-to-use-aiden",
+      "destination": "/aiden/how-to-use-aiden"
+    },
+    {
+      "source": "/endpoints",
+      "destination": "/endpoints/contacts/list-all-contacts"
+    },
     {
       "source": "/builder-support",
       "destination": "/builder"

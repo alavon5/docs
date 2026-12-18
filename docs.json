@@ -390,7 +390,56 @@
           {
             "group": "Start here",
             "pages": [
-              "aiden"
+              "aiden",
+              "aiden/quickstart",
+              "aiden/prompt-tips",
+              "aiden/workspaces"
+            ]
+          },
+          {
+            "group": "Chat and create",
+            "pages": [
+              "aiden/chat",
+              "aiden/models",
+              "aiden/skills",
+              "aiden/files",
+              "aiden/canvas",
+              "aiden/voice"
+            ]
+          },
+          {
+            "group": "Business and marketing",
+            "pages": [
+              "aiden/strategy",
+              "aiden/content",
+              "aiden/newsletters"
+            ]
+          },
+          {
+            "group": "Research and organize",
+            "pages": [
+              "aiden/projects",
+              "aiden/research",
+              "aiden/notebooks",
+              "aiden/sources",
+              "aiden/media-studio"
+            ]
+          },
+          {
+            "group": "Personalize and connect",
+            "pages": [
+              "aiden/profile",
+              "aiden/briefing",
+              "aiden/connections",
+              "aiden/action-review"
+            ]
+          },
+          {
+            "group": "Squad",
+            "pages": [
+              "aiden/squad",
+              "aiden/agents",
+              "aiden/schedules-and-budgets"
             ]
           },
           {
@@ -409,6 +458,15 @@
               "aiden/project-handoff/claude-code",
               "aiden/project-handoff/cursor",
               "aiden/project-handoff/github-copilot"
+            ]
+          },
+          {
+            "group": "Account and reference",
+            "pages": [
+              "aiden/privacy",
+              "aiden/billing",
+              "aiden/troubleshooting",
+              "aiden/glossary"
             ]
           }
         ]

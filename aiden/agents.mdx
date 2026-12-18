@@ -1,0 +1,43 @@
+---
+title: "Build and manage agents"
+description: "Give an agent a clear job, control which materials it can use, and test it before scheduling work."
+---
+
+## Build a focused agent
+
+Open **Squad → Build agent**. Choose **Team** if you need a lead that can coordinate delegates. For a standalone role, choose an independent option. Enter a unique name, role, and the result you expect.
+
+| Field | Example |
+| --- | --- |
+| Name | Sage |
+| Role | Booking coordinator |
+| Responsibilities and outcome | Compare the booking brief with venue notes. Return a table of confirmed times, conflicts, and questions. Quote the source for every time. |
+| Tools | Notebook and Projects, if the relevant material is there. |
+| Skills | Capacity planning and evidence review. |
+
+<Accordion title="See the agent builder and permission choices">
+  ![Build agent form showing role, tools, skills, profile access, approval, schedule, and test controls](/images/aiden/builder.png)
+</Accordion>
+
+Review **Read assigned workspace sources and history**, **Prepare drafts**, and **Include My DNA** separately. Enable **Require approval before each run** if you want to check each assignment first. Leave recurring work off until you’ve checked a sample.
+
+Choose **Test agent**, enter a short test, and select **Run test**. Testing can use credits and leaves the agent inactive. Try a brief with a deliberately missing time. If the agent flags it, return to the builder and select **Add to Squad**. Otherwise revise the instructions and test again.
+
+## Supply the right context
+
+- Under **Tools**, review available workspace data, project briefs, and notebook pages. Account authorization stays in [Connections](/aiden/connections).
+- In **Brand Profile and Intelligence**, keep shared offers, voice, metrics, and constraints current. These details can inform multiple agents in the workspace.
+- Where **Memories** is available, choose **New memory** and record a fact, preference, goal, or constraint. Check the destination agent and review possible conflicts before saving.
+- For meeting notes, use **Add transcript** where offered. Give the transcript a title, check timestamps and speaker names, remove private details, and ask for decisions and open questions.
+
+## Reuse instructions
+
+Open **Skills** to create, import, or assign a skill. For an imported Markdown, text, or JSON file, include a name and prompt and keep it under 50 KB. Use `[input]` for variable material, add test input, and choose **Preview instructions** before saving. Export formats include **SKILL.md** and **JSON**.
+
+A skill supplies instructions. It cannot grant permission to a tool. Review suggestions before assigning them. Removing a Squad skill also removes it from agents using it.
+
+## Direct and maintain the team
+
+In agent chat, use `#` to choose an agent, `/` to pick a skill, or `@` for a workspace tool where offered. Check the recipient before sending. For a team lead, **Delegate review to** appears on eligible assignments with linked team members.
+
+Use **Agents** to edit, duplicate, pause, or archive a role. Stop active assignments before making changes. Check pending work and schedules before archiving. A restored agent starts paused, so review its settings before resuming.

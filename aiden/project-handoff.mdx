@@ -34,12 +34,12 @@ Open the file in a plain-text editor and correct anything the source assistant m
 
 1. Open [AiDen](https://aiden.intel.bosscart.io) and choose the destination **Workspace**.
 2. Start or open a **private chat**.
-3. If you see **Files → Attach project handoff**, select it and choose your `.md` file.
+3. Open the paperclip (**Attach files and context**), select **Upload file**, and choose your `.md` file. If your version offers **Files → Attach project handoff**, you can use that shortcut.
 4. After sharing the handoff, tell AiDen what to pick up. For example, “Read this handoff, summarize the decisions still in force, then draft the email listed under Next action.”
 5. If **Projects** is available in your sidebar, you can create a folder and use **Move to project** in the chat menu to organize the conversation.
 
 <Note>
-  If **Attach project handoff** is absent, paste your reviewed summary into a private chat. For a long handoff, start with the goal, current status, and next action, then share the remaining context as needed.
+  If file uploads are unavailable, paste your reviewed summary into a private chat. For a long handoff, start with the goal, current status, and next action, then share the remaining context as needed.
 </Note>
 
 The handoff gives context to the chat where you share it. If a new chat needs the same handoff, share it again there.
@@ -61,5 +61,5 @@ The handoff gives context to the chat where you share it. If a new chat needs th
 
 ## Troubleshoot
 
-- **The attachment is rejected.** Use a nonempty UTF-8 file ending in `.md`. AiDen accepts files up to 15 MB and uses up to 40,000 characters of extracted text per file. Put current decisions and next steps first, or split longer notes into focused files. You can attach up to three documents in a message.
+- **The attachment is rejected.** Use a nonempty UTF-8 file ending in `.md`. [Chat attachments](/aiden/files) allow up to three documents of 15 MB each. They share a 40,000-character text allowance per message. Put current decisions first and send longer sections in separate messages.
 - **AiDen can't open a referenced file or link.** Attach the authorized source document separately or add a short excerpt to the handoff. A link only points to the original resource.

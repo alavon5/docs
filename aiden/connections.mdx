@@ -1,0 +1,39 @@
+---
+title: "Connections and chat tools"
+description: "Authorize an app, select it for a private chat, and ask a focused question about your data."
+---
+
+**Connections** manages account access. **Tools** controls which of those apps AiDen can use in a conversation. Check both if an app is connected but seems unavailable.
+
+## Connect and test an app
+
+1. Select the intended workspace. Open the account menu and choose **Connections**.
+2. Search for an app, choose **Connect**, then **Authorize** when shown. Verify the account and review the permissions on the provider’s screen.
+3. Return to AiDen and select **Refresh status**. If the app says **Needs authorization**, use **Reconnect**.
+4. Open a private chat with a model that supports tools. Choose **Tools** and include the app, or type `@` to select it from the app picker. Review the selected tools, including any carried into a new chat.
+5. Ask for a narrow lookup. If a permission card appears, check the app and request before choosing **Approve** or **Decline**. Some prompts use **Allow** and **Deny**.
+
+> Check my Google Calendar for Friday from 3 to 7 p.m. Central. List conflicts with a 5 p.m. sound check. Leave the calendar unchanged.
+
+## What each connection can look up
+
+The apps listed in your workspace determine which of these requests you can make.
+
+| App | Try asking for |
+| --- | --- |
+| Gmail | Unread messages from a named sender or a particular thread. Specify the mailbox if you have more than one. |
+| Google Calendar | Meetings in a date range and overlapping events. |
+| Google Tasks | Open tasks ranked by priority. |
+| Google Drive, Dropbox, Box | Files matching a name or keyword. Finding a file may give you only its listing. |
+| Google Docs | A summary and action items from a document link. |
+| Google Sheets | Values from a spreadsheet link and range, such as `Shows!A1:D20`. |
+| Slack, Notion | Messages or pages matching a project name. |
+| Google Analytics | Traffic over a date range. Have your GA4 property ID ready. |
+| QuickBooks, Stripe | Recent invoices and the payment status returned for each. |
+| ActiveCampaign | Recent campaigns, dates, and statuses. |
+
+## Limit access
+
+Remove unneeded tools from the chat. Changing the selection leaves the provider authorization in place. Review **Connections** for account access and the provider’s authorized-app settings to revoke access when needed. [Needs attention](/aiden/briefing#check-needs-attention) has separate Home settings.
+
+A lookup, a draft, and a sent email have different outcomes. Read [Review emails and meetings](/aiden/action-review) before asking AiDen to take an external action.

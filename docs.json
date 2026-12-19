@@ -393,7 +393,6 @@
               "aiden",
               "aiden/quickstart",
               "aiden/my-dna",
-              "aiden/my-dna-expanded",
               "aiden/prompt-tips",
               "aiden/workspaces"
             ]
@@ -531,6 +530,10 @@
     }
   },
   "redirects": [
+    {
+      "source": "/aiden/my-dna-expanded",
+      "destination": "/aiden/my-dna"
+    },
     {
       "source": "/aiden/how-to-use-aiden",
       "destination": "/builder/aiden/how-to-use-aiden"

@@ -392,6 +392,7 @@
             "pages": [
               "aiden",
               "aiden/quickstart",
+              "aiden/my-dna",
               "aiden/prompt-tips",
               "aiden/workspaces"
             ]
@@ -419,9 +420,16 @@
             "group": "Research and organize",
             "pages": [
               "aiden/projects",
-              "aiden/research",
+              "aiden/research"
+            ]
+          },
+          {
+            "group": "Notebook 2.0",
+            "pages": [
               "aiden/notebooks",
               "aiden/sources",
+              "aiden/notebook-writing",
+              "aiden/notebook-actions",
               "aiden/media-studio"
             ]
           },

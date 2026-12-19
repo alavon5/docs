@@ -1,41 +1,55 @@
 ---
-title: "Skills and Workforce"
-description: "Save a repeatable method, use marketing skills, and prepare a draft with a reusable role."
+title: "Skills and saved roles"
+description: "Save instructions you use often, try them in chat and choose when to share a copy with an agent."
 ---
 
-Use a **skill** when you keep giving AiDen the same instructions. Use a [saved project prompt](/aiden/projects) when you want a starting message for one project. Use [Squad](/aiden/squad) to manage an assignment through approval and completion.
+A **skill** saves a method you want to repeat. For example, use the same instructions every time you turn rough notes into a short update. Change the notes each time you use it.
+
+Open **Skills** in the sidebar. **All** combines the skills available in this workspace. **My skills** holds your personal instructions. **Agent skills** shows the copies used by [Squad](/aiden/squad) when available.
+
+![Skills library with All, My skills and Agent skills, search, Import skill, Create skill and the Use in chat and Assign controls](/images/aiden/skills.png)
 
 ## Create a skill
 
-![Workforce on the Skills tab showing the optional suggestion setting and New skill](/images/aiden/skills.png)
-
-1. Open **My skills** under the composer. Check the workspace shown in the library.
-2. Select **Create skill** or **New skill**. Enter a name like “Show recap”.
-3. Enter the instructions below, then select **Save skill**.
-4. Choose **Use skill**. Review the prepared draft, add the facts for this show, and send it.
+1. Choose **Create skill**. Give it a recognizable name like “Weekly update”.
+2. Paste these instructions and choose **Save skill**.
 
 ```text
-Turn the show notes into a recap. Start with the goal and actual results.
-Separate observed facts from guesses. List one change for the next show
-and a way to measure it. Ask for missing numbers instead of inventing them.
+Turn my notes into three short sections called Done, Next and Open questions.
+Keep the dates exactly as written. If a task has no owner, flag it.
+Don’t invent progress or deadlines. Keep the update under 100 words.
 ```
 
-Test it with “Goal 25 signups. Actual 18. The sign went up after the second song.” A good recap reports the seven-signup gap and treats the late sign as a possible cause.
+3. Find the skill with **Search skills**. Choose **Use in chat** and add this test input.
 
-## Use built-in marketing skills
+> I finished the draft. A review is due Wednesday. We still need someone to check the links.
 
-Open **Skills** in the composer tools and search for a task, such as customer research, copy editing, email campaigns, launch planning, conversion tracking, or SEO. Select up to two skills for a message. Add your audience and constraints before sending.
+4. Check that the draft appears under Done, the review under Next and the missing owner under Open questions. If the same mistake happens twice, edit the skill from its menu.
 
-**Research to Report** guides planning, evidence review, and writing. Choose [Deep Research](/aiden/research) separately when you need a background search.
+<Tip>
+  Put reusable instructions in the skill and changing details in the message. For an opening message specific to one project, use a [saved prompt](/aiden/projects).
+</Tip>
+
+## Import, export or assign a skill
+
+- **Import skill** accepts Markdown, text or JSON under 50 KB with a name and up to 1,800 characters of instructions. Review imported text for sensitive information before saving.
+- Use a skill’s menu to edit, remove or export it as **SKILL.md** or **JSON**. To prepare a compatible file, export an existing skill and use it as a template.
+- **Assign** lets you select a Squad agent. Assigning a personal skill creates a saved copy. Later edits to **My skills** stay personal. Edit the copy under **Agent skills** to update the agents using it.
+
+Review assignments before changing or removing an agent skill. A skill gives instructions. Tools and account access still need to be enabled separately.
 
 ## Review suggestions
 
-If available, **Suggest skills automatically** looks for repeated tasks in up to 40 recent private chats from the last 60 days. It skips project chats and attachments and can use allowed profile information and connection status. Check **Show personalized prompts** if suggestions are unavailable.
+Where available, enable **Suggest skills from repeated tasks, My DNA and business context**. Choose **Review suggestion** to inspect and adjust the instructions. Use **Dismiss** or **Restore dismissed suggestions** to manage the list. Suggestions from repeated Squad assignments have a separate control in Agent skills.
 
-Choose **Customize** to review instructions before saving or **Dismiss** to hide a suggestion. Use **Restore dismissed suggestions** to see them again. Edit or remove saved skills from the library.
+## Use built-in marketing skills
+
+In eligible chats, open **Skills** in the composer tools and look for a task like customer research, copy editing or email planning. Choose up to two skills for a message. Add your audience and constraints before sending.
+
+**Research to Report** guides planning, evidence review and writing. Choose [Deep Research](/aiden/research) separately for a background search.
 
 ## Work with a role
 
-Where **Workforce** is available, open a role under Employees, Contractors, or Gig Workers (also called For Hire). Customize an example or add a role, give it a name, and assign the skills and tools it should use. Review connected tools before choosing **Start working**, **Start project**, or **Assign task**.
+Where available, open **Saved roles** from the specialist picker. In **Workforce**, choose a role under Employees, Contractors or Gig Workers. Review its instructions, skills and tools before starting work.
 
-Starting a role can add its selected tools to this chat. Saving a role alone does not run an agent. Manage account authorization in [Connections](/aiden/connections).
+Starting a role can add tools to the current chat. Use [Squad](/aiden/squad) to give an agent a tracked assignment and [Connections](/aiden/connections) to manage account authorization.

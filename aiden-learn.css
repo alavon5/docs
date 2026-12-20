@@ -1,0 +1,209 @@
+/* Only the AiDen landing page uses this treatment. Keep the native page actions and TOC. */
+@font-face {
+  font-family: "AiDen Questrial";
+  src: url("/images/aiden/Questrial-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+html[data-current-path="/aiden"] #content-area,
+#content-container:has(.aiden-learn) {
+  --al-ink: #17191d;
+  --al-text: #414856;
+  --al-border: #dce0e8;
+  --al-surface: white;
+  --al-soft: #f1f3f7;
+  --al-blue: #245da7;
+  --al-tint: #e9efff;
+  --al-banner: linear-gradient(112deg, #f2f5ff, #d2deff);
+  font-family: "AiDen Questrial", Arial, sans-serif;
+}
+html.dark[data-current-path="/aiden"] #content-area,
+.dark #content-container:has(.aiden-learn) {
+  --al-ink: #f1f1f1;
+  --al-text: #c2c6cf;
+  --al-border: #34363a;
+  --al-surface: #191919;
+  --al-soft: #252525;
+  --al-blue: #adcbff;
+  --al-tint: #172038;
+  --al-banner: linear-gradient(112deg, #191c25, #1e2a44);
+}
+#content-container:has(.aiden-learn) [data-layout-item="page-header"] {
+  position: relative;
+  isolation: isolate;
+  margin-top: 54px;
+  padding: 30px;
+  color: var(--al-ink);
+  background: url("/images/aiden/learn-plane.svg") right 12px / 38% auto no-repeat, var(--al-banner);
+  border-radius: 18px;
+}
+#content-container:has(.aiden-learn) [data-layout-item="page-header"] .eyebrow {
+  position: absolute;
+  top: -38px;
+  left: 0;
+  color: var(--al-text);
+  font-size: 14px;
+}
+#content-container:has(.aiden-learn) [data-layout-item="page-header"] div:has(> #page-title) {
+  position: static;
+}
+#content-container:has(.aiden-learn) #page-context-menu {
+  position: absolute;
+  top: -48px;
+  right: 0;
+  min-width: 0;
+  margin: 0;
+}
+#content-container:has(.aiden-learn) #page-title {
+  color: var(--al-ink);
+  font-size: clamp(34px, 3vw, 44px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
+#content-container:has(.aiden-learn) [data-layout-item="page-header"] > .prose {
+  width: 63%;
+  color: var(--al-text);
+  font-size: 18px;
+  line-height: 1.45;
+  letter-spacing: normal;
+}
+.aiden-learn {
+  counter-reset: learn-step;
+  color: var(--al-text);
+  font-size: 16px;
+  line-height: 1.65;
+  letter-spacing: normal;
+}
+.aiden-learn .al-step {
+  counter-increment: learn-step;
+  position: relative;
+  padding: 0 0 30px 44px;
+}
+.aiden-learn .al-step:last-child { padding-bottom: 0; }
+.aiden-learn .al-step::before {
+  content: counter(learn-step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  height: 29px;
+  width: 29px;
+  border-radius: 50%;
+  border: 1px solid var(--al-border);
+  background: var(--al-surface);
+  font-size: 14px;
+  font-weight: 600;
+}
+.aiden-learn .al-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 35px;
+  bottom: 6px;
+  width: 1px;
+  background: var(--al-border);
+}
+.aiden-learn .al-step h2 {
+  font-size: 21px;
+  color: var(--al-ink);
+  line-height: 29px;
+  margin: 0 0 7px;
+  letter-spacing: -.025em;
+}
+.aiden-learn .al-step p { margin: 0; color: inherit; line-height: inherit; }
+.aiden-learn .al-step strong { color: var(--al-ink); }
+.aiden-learn :is(.al-device, .al-tasks, .al-actions) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.aiden-learn .al-device {
+  background: var(--al-soft);
+  padding: 4px;
+  gap: 2px;
+  width: fit-content;
+  border-radius: 12px;
+  margin: 0 0 30px;
+}
+.aiden-learn button, .aiden-learn .al-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 14px;
+  color: var(--al-text);
+  font: inherit;
+  font-size: 14px;
+  gap: 8px;
+  cursor: pointer;
+  background: transparent;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+.aiden-learn :is(.al-actions,.al-device) svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.aiden-learn button:hover { background: var(--al-soft); color: var(--al-ink); }
+.aiden-learn :is(a,button):focus-visible { outline: 2px solid var(--al-blue); outline-offset: 2px; }
+.aiden-learn .al-device button[aria-pressed="true"] {
+  box-shadow: 0 1px 3px #0002;
+  color: var(--al-ink);
+  background: var(--al-surface);
+}
+.aiden-learn .al-tasks { margin: 16px 0 12px; }
+.aiden-learn .al-tasks button {
+  border-color: var(--al-border);
+  border-radius: 999px;
+}
+.aiden-learn .al-tasks button[aria-pressed="true"] {
+  color: var(--al-blue);
+  border-color: color-mix(in srgb,var(--al-blue) 50%,transparent);
+  background: var(--al-tint);
+}
+.aiden-learn .al-example {
+  padding: 16px 18px 12px;
+  margin-top: 14px;
+  color: var(--al-ink);
+  background: var(--al-surface);
+  border: 1px solid var(--al-border);
+  border-radius: 16px;
+  box-shadow: 0 1px 2px #0001;
+}
+.aiden-learn .al-actions { justify-content: space-between; margin: 14px -5px 0; }
+.aiden-learn .al-actions button { padding: 0 8px; }
+.aiden-learn .al-actions a { background: var(--al-ink); color: var(--al-surface); border-radius: 999px; }
+.aiden-learn .al-actions a:hover { opacity: .85; }
+.aiden-learn .al-error { font-size: 14px; }
+.aiden-learn:has(.al-phone[aria-pressed="false"]) .al-mobile,
+.aiden-learn:has(.al-phone[aria-pressed="true"]) .al-desktop,
+.aiden-learn:has([data-task="launch"][aria-pressed="true"]) .al-example:not([data-example="launch"]),
+.aiden-learn:has([data-task="email"][aria-pressed="true"]) .al-example:not([data-example="email"]),
+.aiden-learn:has([data-task="decision"][aria-pressed="true"]) .al-example:not([data-example="decision"]) {
+  display: none;
+}
+@media (max-width: 700px) {
+  #content-container:has(.aiden-learn) [data-layout-item="page-header"] {
+    padding: 22px 18px;
+  }
+  #content-container:has(.aiden-learn) [data-layout-item="page-header"] > .prose {
+    width: 66%;
+    font-size: 16px;
+  }
+  .aiden-learn .al-step { padding-left: 38px; }
+  .aiden-learn .al-step h2 { font-size: 19px; }
+  .aiden-learn .al-example { padding: 14px; }
+  .aiden-learn button, .aiden-learn .al-actions a { padding-inline: 10px; min-height: 42px; font-size: 13px; }
+}
+@media (max-width: 360px) {
+  #content-container:has(.aiden-learn) #page-title { font-size: 29px; }
+  .aiden-learn .al-actions a { flex: 1 0 100%; }
+}

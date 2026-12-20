@@ -453,6 +453,7 @@
           {
             "group": "Import from another assistant",
             "pages": [
+              "aiden/bring-your-identity",
               "aiden/project-handoff",
               "aiden/project-handoff/chatgpt",
               "aiden/project-handoff/claude",

@@ -5,7 +5,7 @@ description: "Check the correct account balance, read usage receipts, understand
 
 ## Check usage before starting
 
-Expand the sidebar and open **Credit & Context Usage**. For the full view, open **Settings → Account → Billing and usage**. Check the **Billing account** name. Personal usage and a business workspace can have different balances and entitlements.
+Expand the sidebar and open **Credits & Context Usage**. For the full view, open **Settings → Account → Billing and usage**. Check the **Billing account** name. Personal usage and a business workspace can have different balances and entitlements.
 
 | Reading | What it tells you |
 | --- | --- |
@@ -16,13 +16,29 @@ Expand the sidebar and open **Credit & Context Usage**. For the full view, open 
 
 A **token** is a unit of text or other model input. The context display may show estimates, provider-reported counts, and memory separately. If context is nearly full, summarize decisions, start a new chat, and include only the sources needed next. More credits won’t enlarge the selected model’s context window.
 
-## Why can I have credits left and still hit an Insight limit?
+## Why do I only see AiDen Swift?
 
-On Free, [AiDen Insight](/aiden/models#how-free-insight-uses-work) has its own allowance of five requests across a rolling seven days. Buying credits does not reset that allowance. Use Swift or Writer within your plan limits while you wait for a use to become available.
+Free chat uses [AiDen Swift](/aiden/models). To use paid models, switch to an eligible paid account or choose **Upgrade**. Adding credits to another workspace leaves your Personal plan unchanged.
+
+## Why does video need a credit hold?
+
+AiDen temporarily reserves Bosscart Credits to cover the work a request could require. You can’t spend those credits on another request while the hold is active. Once the request settles, AiDen charges for measured usage and releases the rest.
+
+For an audio or video upload in paid chat, AiDen checks your balance before sending the file. If you’re short, the notice shows your available credits and the minimum needed for that request. Nothing is uploaded or charged. You can wait for another hold to clear or check your balance in Billing and usage.
+
+For example, a video question might reserve 42 credits and use 3. The other 39 become available again. The amount depends on the question, the conversation and the processing needed. Even a short clip can require a larger hold than its final charge.
+
+<img src="/images/aiden/chat-21/low-balance.jpg" alt="Example warning showing 3 available credits and a 37-credit minimum, with Add credits and Back to chat actions" width="320" />
+
+In this example you have 3 credits and need 37 available. You are 34 short. If another request finishes and releases 34 or more, you can try again without buying credits.
+
+Video generation is separate from asking about an uploaded clip. When a generation quote is available, the estimate is the expected cost. The maximum is the amount reserved when you confirm. Check the quote for your settings before you start.
 
 ## Read a receipt
 
 In **Billing and usage**, find **Usage and receipts → Recent usage receipts**. Match the date and feature or model to your request.
+
+![Two sample receipts showing a 42-credit hold with 3 charged and 39 released, and a separate 12-credit hold released in full](/images/aiden/chat-21/receipt.png)
 
 - **Bosscart Credits settled** means usage was finalized.
 - **Hold released** or **Hold expired** describes a reservation that no longer holds capacity.
@@ -32,11 +48,36 @@ In **Billing and usage**, find **Usage and receipts → Recent usage receipts**.
 
 [Squad spending limits](/aiden/schedules-and-budgets) control what agents can use within an account. Raising a Squad limit leaves the account balance unchanged.
 
-## Manage a plan or purchase
+## Add credits or upgrade a plan
 
-Authorized users can compare **Plans and pricing**, use **Manage subscription**, or select **Buy credits**. Check the billing account, amount, interval, and checkout total before confirming. See **Billing history** for invoices.
+Open **Billing and usage** and check the account name. A credit warning can take you there directly. Opening the warning or viewing your options does not charge you.
 
-If checkout finished but the balance hasn’t updated, select **Refresh balance** and check billing history before attempting another payment. For a payment issue, use the billing portal or contact the billing administrator.
+A one-time purchase adds **100 Bosscart Credits per US dollar** to the selected billing account. You can buy **$10 to $500** at a time. The purchase leaves your subscription and renewal date unchanged.
+
+1. Open **Settings → Account → Billing and usage**. Check whether you’re paying for Personal or a workspace.
+2. Select **Add credits**. Choose $10, $25 or $50, or enter a custom dollar amount. Check the credit total below the field.
+3. Select **Continue to checkout**. Review the amount and complete the payment in Stripe. If you leave without paying, the order grants no credits.
+4. Return to the same billing account. Check **Purchased credits left**. If payment confirmation is still processing, use **Refresh balance** and check **Billing history** before attempting another purchase.
+
+![Example purchase of 2,500 credits for 25 US dollars before continuing to checkout](/images/aiden/chat-21/buy-credits.png)
+
+For example, a $25 payment adds 2,500 credits. If the account had 200 purchased credits left and no other activity occurred, the new purchased balance is 2,700. A pending hold can make the amount available to spend lower.
+
+### Why can’t I add credits?
+
+| What you see | What to do |
+| --- | --- |
+| **Upgrade** on Free | Compare plans. One-time purchases require an eligible active paid subscription. |
+| **View billing** without permission to buy | Ask the owner or billing administrator for that workspace. |
+| Past due, expired or inactive | Use **Manage subscription** to resolve payment or reactivate. Check your plan status again before buying. |
+| Cancellation scheduled | Resolve the scheduled cancellation before starting another credit purchase. |
+| Paid but missing credits | Confirm the billing account and Stripe payment status. If the balance still looks wrong, contact support with the date, amount and receipt reference. Leave out card details. |
+
+### What happens to purchased credits when a plan lapses?
+
+Purchased credits have no scheduled expiry. A missed payment or expired plan leaves the balance on that billing account. While the account is past due or expired, resolve billing before using metered features again.
+
+If the account moves to an **active Free plan**, metered Free features may still draw on the shared credit balance. Paid models and new top-ups remain unavailable on Free. Check **Purchased credits left** and recent receipts after changing plans.
 
 ## Assign a workspace seat
 

@@ -1,26 +1,121 @@
 ---
-title: "AiDen"
-description: "Plan your next step, work through a decision, or turn a set of notes into something you can use."
+title: "Quickstart"
+description: "Sign in, try your first prompt, and turn the reply into a plan you can use."
+icon: "rocket"
 ---
 
-[Open AiDen](https://aiden.intel.bosscart.io/) and choose **New chat**. Start with one thing you want to finish, how much time you have and what a useful answer would look like.
+import { LearnDevice, LearnTask, LearnExample } from '/snippets/aiden-learn.jsx';
 
-> I have 20 minutes and a long list of things to do. Ask me for the list, then help me pick one task I can finish now.
+<div className="aiden-learn">
+
+<LearnDevice />
+
+<div className="al-step">
+
+## Sign in to AiDen
+
+<div className="al-desktop">
+
+[Open AiDen](https://aiden.intel.bosscart.io/) in your browser and enter your Bosscart email. Select **Email me a sign-in link** and open the newest link in the same browser.
+
+</div>
+
+<div className="al-mobile">
+
+[Open AiDen](https://aiden.intel.bosscart.io/) in your phone’s browser. Enter your Bosscart email, tap **Email me a sign-in link** and open the newest link in that same browser.
+
+</div>
+
+</div>
+
+<div className="al-step">
+
+## Start a new chat
+
+<div className="al-desktop">
+
+Check the [workspace](/aiden/workspaces) at the top of the sidebar, then select **New chat**. You can keep the default model for your first message.
+
+</div>
+
+<div className="al-mobile">
+
+Tap the menu at the top left, check your [workspace](/aiden/workspaces), then tap **New chat**. Tap the message box to type. Expand the tray below it to see more tools.
+
+</div>
+
+</div>
+
+<div className="al-step">
+
+## Try your first prompt
+
+Choose a task and select **Copy & open AiDen**. If the message box is empty, paste the prompt. Change the details to fit your business, then select the send arrow.
+
+<LearnTask />
+
+<LearnExample task="launch">
+  I’m launching a Saturday baking class in two weeks. I have 12 seats and a $100 budget. Give me a day-by-day plan to fill the class, starting with one thing I can do today.
+</LearnExample>
+
+<LearnExample task="email">
+  Write a friendly reminder for people who booked my Saturday baking class. We start at 10 a.m. and provide all the ingredients. Include a subject line and keep the email under 80 words.
+</LearnExample>
+
+<LearnExample task="decision">
+  I can spend $100 on local ads or offer five $20 referral discounts to fill my baking class. Compare the risks of each option in a table. Ask me what you need to know before recommending one.
+</LearnExample>
+
+</div>
+
+<div className="al-step">
+
+## Ask a follow-up
+
+Stay in the same chat and add one detail that changes the answer. Try this with the example you picked.
+
+<LearnExample task="launch" followUp>
+  I only have 30 minutes each evening. Which tasks would you keep?
+</LearnExample>
+
+<LearnExample task="email" followUp>
+  Make the opening warmer and add a line asking about food allergies.
+</LearnExample>
+
+<LearnExample task="decision" followUp>
+  I have 40 past students and no ad experience. How does that change your advice?
+</LearnExample>
+
+</div>
+
+</div>
+
+## Next steps
 
 <CardGroup cols={2}>
-  <Card title="Start your first chat" href="/aiden/quickstart">
-    Try a question, change a constraint and find the answer again.
+  <Card title="Better prompts" icon="message-square" href="/aiden/prompt-tips">
+    Give AiDen enough detail to write a useful first draft.
   </Card>
-  <Card title="Set up My DNA" href="/aiden/my-dna">
-    Match your screen to the five-step setup or profile tabs and choose what AiDen can use.
+  <Card title="Notebooks" icon="book-open" href="/aiden/notebooks">
+    Check two sources, edit a note and share the result.
   </Card>
-  <Card title="Choose a model" href="/aiden/models">
-    Compare Swift, Writer, Insight, Genius Fast and Mastery by task and plan.
+  <Card title="Skills" icon="puzzle" href="/aiden/skills">
+    Save instructions for work you repeat.
   </Card>
-  <Card title="Try Notebook 2.0" href="/aiden/notebooks">
-    Check two sources, edit a note and make a shareable result.
+  <Card title="Squad" icon="users" href="/aiden/squad">
+    Give an agent an assignment and review the result.
+  </Card>
+  <Card title="My DNA" icon="fingerprint" href="/aiden/my-dna">
+    Tell AiDen how you work and choose where to use that context.
+  </Card>
+  <Card title="Connections" icon="plug" href="/aiden/connections">
+    Choose which apps AiDen can use in a chat.
   </Card>
 </CardGroup>
+
+Try [planning an hour of work](/aiden/quickstart), learn to [choose a model](/aiden/models), or start a new chat with this question.
+
+> I have 20 minutes and a long list of things to do. Ask me for the list, then help me pick one task I can finish now.
 
 ## Find the right tool
 

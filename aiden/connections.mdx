@@ -13,9 +13,30 @@ Working from your notes? See [Notebook actions](/aiden/notebook-actions) to save
 2. Search for an app, choose **Connect**, then **Authorize** when shown. Verify the account and review the permissions on the provider’s screen.
 3. Return to AiDen and select **Refresh status**. If the app says **Needs authorization**, use **Reconnect**.
 4. Open a private chat with a model that supports tools. Choose **Tools** and include the app, or type `@` to select it from the app picker. Review the selected tools, including any carried into a new chat.
-5. Ask for a narrow lookup. If a permission card appears, check the app and request before choosing **Approve** or **Decline**. Some prompts use **Allow** and **Deny**.
+5. Ask for a narrow lookup that names the app and what you want to find. If a permission card appears, check the app and request before choosing **Approve** or **Decline**. Some prompts use **Allow** and **Deny**.
 
 > Check my Google Calendar for tomorrow afternoon. Find two open 30-minute slots and tell me which time zone you used. Leave the calendar unchanged.
+
+## Connect directly from chat
+
+You can also start a connection from a tool-enabled private chat without leaving the conversation.
+
+1. Open **Connected apps** (the tools picker) in the composer, or type `@` and search for the app.
+2. Choose **Connect** beside an app that is not connected, or **Reconnect** if it needs authorization.
+3. Complete the account sign-in and consent in the authorization tab. If the tab does not open, select the **Authorize** link shown beside the app. Return to AiDen and refresh the connection status.
+4. Select the connected app for the chat. Check the workspace and account before asking for a lookup.
+
+If **Could not start authorization** appears, try again from **Manage Connections**, or check that the app is supported in your workspace. Connecting an app does not by itself authorize sending a message, editing a record, or making an external change.
+
+## Understand lookup approvals
+
+In an ordinary private chat, a clear read-only request for one enabled app can run without a separate lookup approval. For example:
+
+> Find my Gmail email from Alex about the January invoice. Show the subject and date; leave the email unchanged.
+
+AiDen uses one lookup per app per turn for these connected-app reads. If a request is unclear or needs a different connected app, you may see one approval for that app. Review the request before allowing it. If the first result is not enough, narrow the question and send a new message rather than waiting for repeated searches in the same turn.
+
+Automatic lookup approval does not bypass provider sign-in, workspace and account permissions, or [review of drafts and external actions](/aiden/action-review). Temporary chats, public readers, and some other modes may not support the same behavior.
 
 ## What each connection can look up
 

@@ -8,7 +8,7 @@
     "light": "#FFFFFF",
     "dark": "#15803D"
   },
-  "favicon": "https://mintlify.s3.us-west-1.amazonaws.com/alavon365/gradient_icon-6787089.png",
+  "favicon": "/gradient_icon-6787089.png",
   "navigation": {
     "tabs": [
       {

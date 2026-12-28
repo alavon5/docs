@@ -1,6 +1,6 @@
 ---
 title: "Search, research, and watchlists"
-description: "Look up a fact, inspect a page, plan a background report, or track changes to a public URL."
+description: "Control automatic Web Search, compare recent posts, find published studies and plan a research report."
 ---
 
 | Your question | Choose |
@@ -8,12 +8,20 @@ description: "Look up a fact, inspect a page, plan a background report, or track
 | “What are the opening hours this weekend?” | **Web Search** or **Quick Research** for a short answer with sources. |
 | “What does this page say about returns?” | **Browser** for a snapshot of one public page. |
 | “How do these services compare?” | **Deep Research** or **Researcher** for a planned investigation. |
-| “Has this page’s pricing changed?” | **Watchlists** for recurring checks. |
+| “What are people saying about this topic?” | **Last 30 Days** for a sample of recent posts. |
+| “What studies cover this question?” | **Wellness Assistant** or a **PubMed** lookup. |
+| “Has this page’s pricing changed?” | **Watchlists** for eligible pilot accounts. |
 | “What did our interviews say?” | [Notebook](/aiden/notebooks) for your own material. |
 
 ## Search the public web
 
-In a private chat, select **Web Search** in the composer tools or choose **Quick Research** in the model picker where offered. For Quick Research in Personal, put the public question and any needed details in the new message. Specify the place, date range and sources you prefer. Open the citations and verify that they support the answer.
+New private chats and [Arena](/aiden/models#compare-two-answers-in-arena) start with **automatic Web Search**. AiDen can look up changing facts such as pricing, opening hours and release dates. It can answer a rewrite or calculation without searching.
+
+- For one search, start a public question with `/search` while Web Search is enabled.
+- To turn search off, select the **Web Search** globe in the composer tray. Select it again to return to automatic search.
+- On desktop, **Shift-click** the globe to always search eligible public questions. Check the control again when you start another chat.
+
+AiDen builds the public search from your new question. Leave out confidential details. For **Quick Research** in Personal, put the full public question in one message. Open the citations to check the dates and supporting text. Search and model usage can use credits.
 
 > Find the official opening hours for [place] on [date]. Link to the original page and flag any holiday exceptions.
 
@@ -30,7 +38,7 @@ You can also paste public links into chat. Where page inspection is enabled, ask
 1. In a private Personal chat with access, open **Deep Research**. **Basic** finds key facts, **Deep** compares more sources, and **Extensive** builds a broader report.
 2. In an eligible business workspace, you may see **Researcher** instead. Choose **Investigative** to check a timeline and gaps, or **Journalistic** to corroborate accounts and add context.
 3. Enter a focused topic of 3–150 characters. Select **Review plan**. Edit the proposed questions, up to three, one per line.
-4. Check the scope and any usage notice. Select **Approve and start**. AiDen searches public sources in the background.
+4. If **Recent public posts** appears, [choose whether to include social research](#research-recent-public-posts). Check the scope and any usage notice. Select **Approve and start**. AiDen searches public sources in the background.
 5. Look in **Recent research** or **Notifications**. When the status is **Ready**, select **Open report**. Eligible Personal accounts can also find completed reports in **Media Library → Research reports**.
 
 Try the topic “Comparing online meeting tools” with these questions.
@@ -43,8 +51,42 @@ Which details are missing from the providers’ comparison pages?
 
 Keep confidential details out of public searches. For analysis alongside internal material, add a finished report as a [research document](/aiden/sources) in Notebook.
 
+## Research recent public posts
+
+Try “Search Reddit for beginner baking classes” as a separate message in an eligible private text chat. You can also use `/treg youtube beginner baking classes` or `/treg tiktok beginner baking classes`. Review the linked posts and dates. The sample covers the last 30 days, counted in UTC, and can’t tell you how common an opinion is.
+
+### Last 30 Days
+
+To check several sources, open **Skills → All**, search for **Last 30 Days** and choose **Open research** or **Run Last 30 Days**. Enter a short **Public topic**. Check **Bill to** if shown, select sources and review the maximum before choosing **Research**. Reddit, TikTok and YouTube try a free lookup first. An approved lookup can cost up to five credits per source, even with no matches. Cached results, Hacker News and GitHub are free. Model usage is separate.
+
+### Add posts to a research plan
+
+In eligible Chat or Notebook **Deep Research** plans, use **Recent public posts** to control this extra lookup.
+
+| Choice | What it allows |
+| --- | --- |
+| **Auto · free lookups only** | Checks the first supported network named in your topic or questions, using a free lookup only. |
+| **Reddit**, **YouTube** or **TikTok** | Tries that network and allows one paid lookup of up to five Personal credits if the free search falls short. |
+| **Off** | Skips the extra search. |
+
+The main research job has its own usage and can proceed if the optional lookup is unavailable. Business Researcher modes don’t include this option. To check a topic on a schedule, see [Squad monitoring](/aiden/schedules-and-budgets#monitor-a-public-topic).
+
+## Find studies with Wellness Assistant
+
+In a private text chat, select **Specialists → Wellness Assistant** and ask “Find recent studies of sleep quality and attention. Link the papers and tell me which abstracts report sample sizes.” You can also send one of these requests on its own.
+
+| Request | What to look for |
+| --- | --- |
+| `/pubmed sleep quality and attention` | Up to three PubMed records and available excerpts. |
+| `Explain PMID 30374942` | A specific record identified by its PubMed ID. |
+| `/medical sources` | The available Medical MCP sources, including trial registries and guidelines. |
+
+Use a public topic. Explicit search terms go to the relevant sources. Leave out personal records and send the lookup separately from attachments, connected apps, voice and Web Search requests. Check each citation, the study population and what the authors actually measured. A small sample of papers can’t establish a diagnosis.
+
 ## Monitor a public page
 
-Open **Watchlists**, enter the public page URL, and select **Watch page**. The first snapshot establishes a baseline. AiDen checks readable page content daily. Expand **Changes detected** to inspect **Added** and **Removed** text. Open the original page before acting on a change.
+**Watchlists** is a limited pilot for master accounts. You can track up to five public pages per account. Open **Skills → Watchlists → Manage pages**, enter a public page URL and choose **Watch page**. The first snapshot establishes a baseline. AiDen checks readable page content daily. Expand **Changes detected** to inspect **Added** and **Removed** text. Open the original page before acting on a change.
 
-Choose **Pause** to stop checks and **Resume** to restart them. A watchlist can miss changes to images, interactive elements, or content behind a login.
+For a report, assign **Watchlists** to a [Squad agent](/aiden/agents) in Skills. Give it a task such as `/watch https://example.com/pricing` with only the URL after the command. The agent can reuse a recent check and report dated changes. Regular Squad charges apply to reports.
+
+In **Manage pages**, choose **Pause** to stop checks or **Resume** to restart them. A watchlist can miss changes to images, interactive elements, or content behind a login.

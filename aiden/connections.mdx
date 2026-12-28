@@ -3,21 +3,38 @@ title: "Connections and chat tools"
 description: "Authorize an app, select it for a private chat, and ask a focused question about your data."
 ---
 
-**Connections** manages account access. **Tools** controls which of those apps AiDen can use in a conversation. Check both if an app is connected but seems unavailable.
+**Connections** lists the accounts AiDen can use. Each sign-in belongs to you. You can use it in more than one workspace without giving other members access.
 
-Choosing **Continue with Google** signs you in to AiDen. To use Gmail or Google Calendar in chat or [Daily Briefing](/aiden/briefing#check-needs-attention), connect each app separately in the workspace where you need it.
-
-Working from your notes? See [Notebook actions](/aiden/notebook-actions) to save Gmail drafts, search connected apps and add a Google task or calendar block.
+**Continue with Google** signs you in to AiDen. To look up email or meetings, connect Gmail or Google Calendar separately.
 
 ## Connect and test an app
 
-1. Select the intended workspace. Open the account menu and choose **My connections** in Personal or **Work connections** in a business workspace. Each sign-in belongs to you in that workspace. Other members use their own sign-ins.
-2. Search for an app, choose **Connect**, then **Authorize** when shown. Verify the account and review the permissions on the provider’s screen.
-3. Return to AiDen and select **Refresh status**. If the app says **Needs authorization**, use **Reconnect**.
-4. Open a private chat with a model that supports tools. Choose **Tools** and include the app, or type `@` to select it from the app picker. Review the selected tools, including any carried into a new chat.
-5. Ask for a narrow lookup. If a permission card appears, check the app and request before choosing **Approve** or **Decline**. Some prompts use **Allow** and **Deny**.
+1. From your account menu, open **Connections** and search by app or account name. Connected apps appear first. Choose **Connect** for a new app or **Manage → Add account** for another sign-in.
+2. Check **Workspaces** before signing in. Select Personal, a named business or both. Clear any preselected workspace where you don’t want this account available.
+3. Sign in with the provider and review the permissions. Back in AiDen, open **Manage** to confirm the account and workspaces. Choose **Review** if the app needs attention.
+4. Start a private chat in the intended workspace. Select the app beside **+**, under **Tools** or with `@` where available. Ask for one specific lookup.
 
 > Check my Google Calendar for tomorrow afternoon. Find two open 30-minute slots and tell me which time zone you used. Leave the calendar unchanged.
+
+If the app says **Setup pending**, **Request** emails the app name and your sign-in email to the setup team. **Requested** means the request was submitted. You’ll still need to connect the account once setup is available.
+
+## Choose the account and workspace
+
+In **Manage**, check **Workspaces** under the individual sign-in. The app card summarizes all your accounts. Use **Manage in** to pick a workspace, then choose **Make primary** on the account to use for lookups there. For example, you can use a work mailbox in Business and a different primary mailbox in Personal.
+
+To remove access in just one workspace, clear that workspace and save. **Disconnect** removes the sign-in everywhere you use it in AiDen. Previously imported material stays in place.
+
+## Control lookups in Business chat
+
+In **Connections → Manage → Chat access**, choose how private Business chats can look up data. The setting applies to all your sign-ins for that app in this workspace and browser. It covers Gmail, Google Calendar, Drive, Docs, Sheets, Tasks, Slack, Notion, Dropbox and Box.
+
+| Setting | What happens |
+| --- | --- |
+| **Read on request** | “Check my inbox for the last 48 hours” can run directly. An indirect request like “Draft a reply to the latest message from Jo” still asks first. |
+| **Ask every time** | Review the proposed lookup before AiDen contacts the app. |
+| **Off** | Blocks these chat lookups. The sign-in and notification settings stay in place. |
+
+Check the account and scope of any permission request before approving it. For a time range, Gmail can check up to 30 message previews. If the result is partial, narrow the date range or name the sender.
 
 ## What each connection can look up
 
@@ -35,9 +52,34 @@ The apps listed in your workspace determine which of these requests you can make
 | Google Analytics | Traffic over a date range. Have your GA4 property ID ready. |
 | QuickBooks, Stripe | Recent invoices and the payment status returned for each. |
 | ActiveCampaign | Recent campaigns, dates, and statuses. |
+| Outlook, Google Contacts | Recent message subjects or contact names. |
+| Todoist, Canva | Tasks or designs available to the connected account. |
+| Shopify | A count of products in the connected store. |
+| Mercury, Brex, Ramp | Account summaries for the selected business account. |
+
+## Use an app without another sign-in
+
+Open **Connected apps → No sign-in needed** where available. These tools use public queries. Include a city or landmark when the location matters and leave out personal details.
+
+| Tool | Example |
+| --- | --- |
+| Google Maps | `/maps How long is the walk from Bryant Park to Times Square in New York?` |
+| Job Search | `/jobs Find two software engineer jobs in Chicago with links.` |
+| Beach Day | Choose **Beach Day** and ask for the coordinates of Venice Beach. |
+
+## Shop or connect a store
+
+- **Shop** helps you compare products in a private chat with tools. Choose **No sign-in needed → Shop** or try `/shop waterproof hiking jackets under $100`. Specify your country and currency if you need something other than US prices in dollars. Check the variant, seller and quantity. **Review checkout** prepares a link to that seller’s checkout. The cart stays in the reply until you leave. You decide whether to pay on the merchant’s site.
+- **Shopify** connects your store. Choose **Commerce → Shopify** and enter the store subdomain without `.myshopify.com`. Select Shopify in chat and ask “How many products are in my Shopify store?” This lookup covers the product count only. Orders, customers, inventory levels and changes to the store are outside its scope.
+
+## Check a financial account
+
+The locked **Finance** page under **Products** shows sample data. Joining the waitlist records your interest and leaves your subscription and bank access unchanged.
+
+For an account summary, use an available provider in **Connections**. Chat supports limited lookups such as balances by currency for Airwallex or business account summaries for Ramp. Check the account and date at the provider before relying on the figures. Keep credentials and recovery phrases out of chat.
+
+For a change to Mercury, Brex or Ramp, start in **Manage** and [review the specific action](/aiden/action-review#review-a-financial-action). For email and calendar work, see [Action review](/aiden/action-review) or [Notebook actions](/aiden/notebook-actions).
 
 ## Limit access
 
-Remove unneeded tools from the chat. Changing the selection leaves the provider authorization in place. Review **Connections** for account access and the provider’s authorized-app settings to revoke access when needed. To stop checking an app when you open Home, uncheck it under **Needs attention** in **Connections**.
-
-A lookup, a draft, and a sent email have different outcomes. Read [Review emails and meetings](/aiden/action-review) before asking AiDen to take an external action.
+Remove an app from the chat tools to stop using it in that conversation. For [Home alerts](/aiden/briefing#choose-which-apps-to-check), change **Manage → Notifications** separately. Review the provider’s authorized apps if you also want to revoke access there.

@@ -5,7 +5,17 @@ description: "Give an agent a clear job, control which materials it can use, and
 
 ## Build a focused agent
 
-Open **Squad → Build agent**. Choose **Team** if you need a lead that can coordinate delegates. For a standalone role, choose an independent option. Enter a unique name, role, and the result you expect.
+Open **Squad → Build agent**. To try a template, use **Start from a template** on a blank agent before entering any details. Choose a starting role, then edit the name, role and brief.
+
+| Template label | Agent type | Example |
+| --- | --- | --- |
+| **Salary** | Team | A Personal Assistant helps plan each day. |
+| **Contract** | Contractor | A Travel Planner prepares one trip itinerary. |
+| **Gig** | For Hire | A Document Assistant reviews one document. |
+
+The labels describe the scope of work. A template starts without assigned skills, tools, My iDNA, workspace reading or a schedule. Review spending limits separately.
+
+For a blank agent, choose **Team** if you need a lead that can coordinate delegates. For a standalone role, choose an independent option. Enter a unique name, role, and the result you expect.
 
 | Field | Example |
 | --- | --- |
@@ -19,7 +29,7 @@ Open **Squad → Build agent**. Choose **Team** if you need a lead that can coor
   <img src="/images/aiden/builder.png" alt="Build agent form showing role, tools, skills, profile access, approval, schedule, and test controls" width="510" />
 </Accordion>
 
-Review **Read assigned workspace sources and history**, **Prepare drafts**, and **Include My DNA** separately. Check [your profile](/aiden/my-dna) before allowing personal information in an assignment. Enable **Require approval before each run** if you want to check each assignment first. Leave recurring work off until you’ve checked a sample.
+Review **Read assigned workspace sources and history**, **Prepare drafts**, and **Include My iDNA** separately. Check [your profile](/aiden/my-dna) before allowing personal information in an assignment. Enable **Require approval before each run** if you want to check each assignment first. Leave recurring work off until you’ve checked a sample.
 
 Choose **Test agent**, enter a short test, and select **Run test**. Testing can use credits and leaves the agent inactive. Try a brief with a deliberately missing time. If the agent flags it, return to the builder and select **Add to Squad**. Otherwise revise the instructions and test again.
 
@@ -35,6 +45,23 @@ Choose **Test agent**, enter a short test, and select **Run test**. Testing can 
 Open [Skills](/aiden/skills) in the sidebar to create, import or assign a skill. Use **Agent skills** to check which agents use the same instructions. For an imported Markdown, text, or JSON file, include a name and prompt and keep it under 50 KB. Use `[input]` for variable material, add test input, and choose **Preview instructions** before saving. Export formats include **SKILL.md** and **JSON**.
 
 A skill supplies instructions. It cannot grant permission to a tool. Review suggestions before assigning them. Removing a Squad skill also removes it from agents using it.
+
+## Connect an agent to Telegram or your app
+
+On eligible accounts, open the agent’s details and choose **Agent channels**, or go to **Settings → Agent communication channels**. Check the workspace and **Who should reply?** Each channel routes to one available Squad agent or AiDen. Messages count toward that account’s limits and can use credits.
+
+<Tabs>
+  <Tab title="Telegram">
+    Create a dedicated bot with BotFather. Connecting it stops polling, and a bot with an existing webhook can’t connect. Enter its token only in **Bot token** and choose **Connect bot**.
+
+    Choose **Open Telegram** and press **Start** in the private chat. Enter the code in AiDen within 10 minutes and choose **Confirm**. Only the paired private chat can request replies.
+  </Tab>
+  <Tab title="App integration (API)">
+    Choose **Create API key**. Store the key privately before changing anything or refreshing. Anyone with the key can send billable requests. Use **Download API reference** for the message and reply endpoints.
+  </Tab>
+</Tabs>
+
+Under **Your channels**, pausing or switching the replying agent stops pending replies and starts a new history. The key or paired chat stays the same. Choose **Disconnect → Confirm disconnect** to permanently remove the channel and its queued work.
 
 ## Direct and maintain the team
 

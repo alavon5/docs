@@ -5,7 +5,14 @@ description: "Resolve sign-in, missing tools, uploads, research, voice, and usag
 
 ## I can’t sign in
 
-Open [AiDen](https://aiden.intel.bosscart.io/) with the email attached to your Bosscart account. Request a fresh sign-in link and open only the newest link in the same browser profile. If your mail app launches a different browser, open the link in the original one. Check spam and wait a minute if you see a rate limit.
+Open [AiDen’s sign-in page](https://aiden.intel.bosscart.io/login) even if you’re already signed in to Studio or Intelligence. Each app asks you to sign in separately.
+
+- **Google** — Choose **Continue with Google** and select the account with your Bosscart email. If Google won’t open or you canceled the sign-in, try again or use the email option.
+- **Email** — Enter your Bosscart email and choose **Email me a sign-in link**. Open only the newest link in the browser profile that requested it, with cookies enabled. If your mail app opens a different browser, switch back to the original one. Check spam if the email is missing. If you hit a request limit, wait a minute before trying again.
+
+<Accordion title="Where are the two sign-in options?">
+  <img src="/images/aiden/sign-in.png" alt="AiDen sign-in screen with Continue with Google above the email address field and Email me a sign-in link below it" width="320" />
+</Accordion>
 
 If AiDen says the account needs linking or activation, keep the exact error and contact your administrator or support. Never send a sign-in link to someone else.
 
@@ -13,21 +20,30 @@ If AiDen says the account needs linking or activation, keep the exact error and 
 
 Check these in order before changing plans.
 
-1. **Workspace**. Expand the sidebar. My DNA setup is in Personal. Business context belongs to its named workspace.
-2. **Mode**. Start a regular private chat. Public chats and Stealth Mode have fewer tools.
+1. **Workspace**. Expand the sidebar. My iDNA setup is in Personal. Business context belongs to its named workspace.
+2. **Mode**. Start a regular private chat. A public link opens a read-only copy. Stealth Mode has fewer tools.
 3. **Composer**. Expand the tools under the message box. Exit Arena or image mode if they conflict with the task. Select a model that supports the tool or file.
 4. **Access**. Check **Connections**, selected chat tools, and your workspace seat. Some features, including live voice, research depths, and Squad, are available only to selected accounts.
 
 ## My screen looks different
 
 <AccordionGroup>
-  <Accordion title="My DNA looks different on my screen">
-    If you see **My HABITS** with five numbered steps, open [Preferences → Communication and privacy](/aiden/my-dna#choose-when-to-include-it). If you see **Overview** and **Identity** tabs, open [Access](/aiden/my-dna#preview-what-aiden-can-use). On a phone, check **More**.
+  <Accordion title="Where did My DNA go?">
+    Choose the fingerprint beside your account. **Switch to Personal** if prompted. [My iDNA](/aiden/my-dna) is the new name. Select **Edit HABITS Profile** to change saved answers. **My HABITS** in the sidebar opens exercises.
 
-    Still unsure? [Match your screen](/aiden/my-dna#match-your-screen) before continuing.
+    To use a saved preference, check **Preferences → Communication and privacy**, confirm your answers and choose **Use My iDNA for this message** in a private Personal chat.
+  </Accordion>
+  <Accordion title="I can share a reply but can’t publish a notebook">
+    [Chat links](/aiden/privacy#share-an-eligible-conversation) can include selected text on Free and paid plans. [Notebook links](/aiden/notebooks#share-a-notebook) require a paid plan and, in a workspace, owner or admin access. To keep a chat for yourself, use **Save to Notebook** below the reply.
+  </Accordion>
+  <Accordion title="My notebook is missing from Add notebooks">
+    Check that the notebook belongs to the current workspace. Start a new private text message outside Arena, Scholar and image mode. Open [Add notebooks](/aiden/notebooks#use-several-notebooks-in-main-chat) under **+** and search by name.
   </Accordion>
   <Accordion title="I can’t choose a model I saw in another account">
     [Check your model choices](/aiden/models). Free chat uses Swift. For AiDen 2.1, switch to an eligible paid workspace and open a private chat outside Stealth Mode. If you picked another model earlier, select 2.1 beside Send.
+  </Accordion>
+  <Accordion title="I can’t find Advanced Models with Max">
+    Switch to the [Max Business workspace](/aiden/models#use-advanced-models-in-business-chat), turn off Stealth Mode and open a private chat. Check your active plan, assigned seat and available credits. A founder badge alone doesn’t grant access. On a phone, switch from **Featured** to **All Models** before searching.
   </Accordion>
   <Accordion title="I can’t attach a recording">
     Use a private AiDen 2.1 chat on an active paid plan. Exit Arena and Stealth Mode. Select **+ → Attach audio or video** and choose [one supported recording](/aiden/files#ask-about-audio-or-video). For an expired upload, attach the original again. If you received a low-balance warning, [check the temporary hold](/aiden/billing#why-does-video-need-a-credit-hold) first.
@@ -36,7 +52,7 @@ Check these in order before changing plans.
     Check the billing account and refresh the balance. A purchase in Personal stays in Personal. Look at purchased credits, open holds and billing history separately. If Stripe shows a completed payment, [check the purchase steps](/aiden/billing#add-credits-or-upgrade-a-plan) before paying again.
   </Accordion>
   <Accordion title="I can’t see Sources, Writing tools or Media Studio">
-    In [Notebook 2.0](/aiden/notebooks), exit Quiet mode, choose **Note** for Writing tools and open the side panels with the double chevrons. On a phone, tap the three dots. On narrow screens, one panel may close when another opens.
+    In [Notebook 2.0](/aiden/notebooks), exit Quiet mode, choose **Note** for Writing tools and open the side panels with the double chevrons. On a phone, use the panel selector. On narrow screens, one panel may close when another opens.
   </Accordion>
   <Accordion title="A rewrite would replace too much">
     Check the scope. **Full document · Current page** covers the whole page. Choose **Discard**, highlight just the paragraph and run [Writing tools](/aiden/notebook-writing) again. **Save as new page** keeps both versions.
@@ -57,10 +73,15 @@ Check these in order before changing plans.
 | File is missing or only partly read | Check processing under **Choose uploaded files**. Send shorter excerpts within the [shared document limit](/aiden/files). |
 | Notebook gives a generic answer | Open each source, check readable text or a transcript, and verify selected items. [Add the missing excerpt](/aiden/sources) if needed. |
 | Research seems stuck | Check **Recent research**, the bell, and **Media Library** for a saved report before starting a second run. |
-| App says connected but returns no results | Check the provider account and workspace, select it under **Tools**, and narrow the query. Use **Reconnect** if prompted. |
+| App says connected but returns no results | Open **Connections → Manage**, check the primary sign-in and **Workspaces**, then check [Chat access](/aiden/connections#control-lookups-in-business-chat) in Business. Select the app for this chat and narrow the query. |
 | Unsure whether an email went out | Check the sent thread or calendar directly. Follow the [action status guide](/aiden/action-review#check-the-outcome) before retrying. |
-| Voice never starts | Send or remove pending attachments, check microphone permissions, and check voice limits. Try [dictation](/aiden/voice) for an editable draft. |
-| Queue or schedule paused | Resolve pending reviews, check limits, and resume. Keep the tab open. [Squad](/aiden/schedules-and-budgets) skips missed occurrences. |
+| Daily Briefing has no alert count | Check [Manage → Notifications](/aiden/briefing#choose-which-apps-to-check) in this workspace and browser. **Off** pauses all events. **Waiting for setup** means the event isn’t active yet. |
+| Dictation stopped without sending | Check the message box for a transcript. If the recording reached one minute or you edited the draft while recording, review the text and select **Send** yourself. |
+| Voice never starts | Send or remove pending attachments, check microphone permissions, and check voice limits. For a single spoken message, try [dictation](/aiden/voice). |
+| Chat queue paused | Keep the tab open, resolve any pending review, edit affected messages and choose **Resume queue**. |
+| Scheduled assignment didn’t run | Check [Schedules](/aiden/schedules-and-budgets), approvals and spending limits. Older browser schedules need the workspace open. **Runs in background** can work with the tab closed. |
+| No Squad email | Check [completion settings](/aiden/schedules-and-budgets#choose-alerts-and-review-usage) and the assignment status. Approvals, failures and budget alerts stay in AiDen. |
+| Search didn’t include current sources | Check the **Web Search** globe, then try [a single public question](/aiden/research#search-the-public-web) starting with `/search`. |
 | Credits appear incorrect | Check the billing account, reset date, and [receipt status](/aiden/billing#read-a-receipt). Refresh the balance before repeating checkout. |
 
 ## Get help

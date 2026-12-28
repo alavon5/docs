@@ -1,6 +1,6 @@
 ---
-title: "Review emails and meetings"
-description: "Check drafts, distinguish tool permission from sending, and handle partial or uncertain results."
+title: "Review connected actions"
+description: "Check email, meeting and financial requests before confirming and verify the result at the provider."
 ---
 
 ## Start with a draft
@@ -28,6 +28,20 @@ This flow does not add attachments, create meeting links, send to multiple email
 <Note>
   Working in Notebook? **Save to Gmail** creates a draft. **Create event** adds a private calendar block without guests. Check [Notebook actions](/aiden/notebook-actions) for those steps.
 </Note>
+
+## Review a financial action
+
+Open [Connections](/aiden/connections) and choose **Manage** on the provider. Check **Manage in** and the account before starting. These controls are separate from chat and voice lookups.
+
+| Provider | Where to start | What to check |
+| --- | --- | --- |
+| Mercury | **Payments and transfers** | If prompted, choose **Continue to Mercury** and authorize the same organization. Confirmed note and category edits apply immediately. Payment, transfer and new recipient requests still need approval in Mercury under **Tasks → Needs approval**. |
+| Brex | **Expenses and budgets** | Check the expense memo, expense details or budget. For a field in minor units, 7,500 represents $75.00 in USD. |
+| Ramp | **Bills and reimbursements** | Check the transaction memo, draft bill or reimbursement details. A receipt link must use HTTPS on a Ramp domain. |
+
+For Brex or Ramp, **Allow once** lets you prepare one request. The provider still checks your permissions. Verify the account, operation, amount, currency and destination on the final review. Cancel if anything is wrong.
+
+Forms expire after 10 minutes. A final review lasts three minutes and works once. If the result is unclear, check the provider before starting another request.
 
 ## Check the outcome
 
